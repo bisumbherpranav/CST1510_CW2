@@ -159,7 +159,7 @@ The tests use temporary databases and a fake AI client, so they do not need a re
 
 ## Author
 
-**Pranav Bisumbher** · M01144608 · [GitHub](https://github.com/bisumbher-pranav)  
+**Pranav Bisumbher** · M01144608 · [GitHub](https://github.com/bisumbherpranav/CST1510_CW2)  
 Built for **CST1510**, Middlesex University.
 
 ## Acknowledgements
